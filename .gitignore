@@ -9,7 +9,6 @@
 *.tsbuildinfo
 
 # Local environment files
-.env*
 !.env.example
 
 # Logs
@@ -20,3 +19,4 @@ pnpm-debug.log*
 
 # OS/editor files
 .DS_Store
+config.bat
